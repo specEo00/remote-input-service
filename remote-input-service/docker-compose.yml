@@ -1,0 +1,19 @@
+services:
+  remote-input-service:
+    build: .
+    restart: unless-stopped
+    privileged: true
+    ports:
+      - "${PORT:-8765}:${PORT:-8765}"
+    environment:
+      HOST: "${HOST:-0.0.0.0}"
+      PORT: "${PORT:-8765}"
+      CONFIG_PATH: "${CONFIG_PATH:-/app/config/remotes.yaml}"
+      LOG_LEVEL: "${LOG_LEVEL:-INFO}"
+      DEBUG_INPUT: "${DEBUG_INPUT:-0}"
+      ENABLE_UINPUT: "${ENABLE_UINPUT:-1}"
+      UINPUT_DEVICE_NAME: "${UINPUT_DEVICE_NAME:-ZhenYe Tech BLE Remote}"
+    volumes:
+      - /dev/input:/dev/input:ro
+      - /dev/uinput:/dev/uinput:rw
+      - ./config/remotes.yaml:/app/config/remotes.yaml:ro

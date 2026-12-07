@@ -1,0 +1,105 @@
+remotes:
+  - name: ZhenYe Tech BLE Remote
+    match:
+      vendor_id: 0x1915
+      product_id: 0x1001
+      name_regex:
+        - "ZhenYe Tech BLE Remote"
+    mappings:
+      KEY_UP: navigate_up
+      KEY_DOWN: navigate_down
+      KEY_LEFT: navigate_left
+      KEY_RIGHT: navigate_right
+      KEY_PAGEUP: shot_plus_1
+      KEY_PAGEDOWN: shot_minus_1
+      KEY_SELECT: activate
+      KEY_ENTER: activate
+      KEY_KPENTER: activate
+      KEY_OK: activate
+      KEY_REPLY: activate
+      KEY_SPACE: activate
+      KEY_PLAYPAUSE: back_or_timer
+      KEY_PLAY: back_or_timer
+      KEY_PAUSE: back_or_timer
+      KEY_PLAYCD: back_or_timer
+      KEY_PAUSECD: back_or_timer
+      KEY_ESC: back_or_timer
+      KEY_HOME: toggle_menu
+      KEY_HOMEPAGE: toggle_menu
+      KEY_BACK: toggle_menu
+      KEY_MENU: toggle_menu
+      KEY_VOLUMEUP: use_timeout
+      KEY_VOLUMEDOWN: recover_timeout
+      BTN_LEFT: activate
+      BTN_MOUSE: activate
+      BTN_RIGHT: toggle_menu
+
+  - name: XING WEI 2.4G USB Composite Remote
+    match:
+      vendor_id: 0x1915
+      product_id: 0x1025
+      name_regex:
+        - "XING WEI 2.4G USB USB Composite Device"
+        - "XING WEI"
+    mappings:
+      KEY_UP: navigate_up
+      KEY_DOWN: navigate_down
+      KEY_LEFT: navigate_left
+      KEY_RIGHT: navigate_right
+      KEY_PAGEUP: shot_plus_1
+      KEY_PAGEDOWN: shot_minus_1
+      KEY_SELECT: activate
+      KEY_ENTER: activate
+      KEY_KPENTER: activate
+      KEY_OK: activate
+      KEY_REPLY: activate
+      KEY_SPACE: activate
+      KEY_PLAYPAUSE: back_or_timer
+      KEY_PLAY: back_or_timer
+      KEY_PAUSE: back_or_timer
+      KEY_PLAYCD: back_or_timer
+      KEY_PAUSECD: back_or_timer
+      KEY_ESC: back_or_timer
+      KEY_HOME: toggle_menu
+      KEY_HOMEPAGE: toggle_menu
+      KEY_BACK: toggle_menu
+      KEY_MENU: toggle_menu
+      KEY_VOLUMEUP: use_timeout
+      KEY_VOLUMEDOWN: recover_timeout
+      BTN_LEFT: activate
+      BTN_MOUSE: activate
+      BTN_RIGHT: toggle_menu
+
+  - name: ZhenYe BLE Remote name fallback
+    match:
+      name_regex:
+        - "ZhenYe Tech BLE Remote (Keyboard|Mouse)"
+        - "ZhenYe Tech BLE Remote"
+    mappings:
+      KEY_UP: navigate_up
+      KEY_DOWN: navigate_down
+      KEY_LEFT: navigate_left
+      KEY_RIGHT: navigate_right
+      KEY_PAGEUP: shot_plus_1
+      KEY_PAGEDOWN: shot_minus_1
+      KEY_SELECT: activate
+      KEY_ENTER: activate
+      KEY_KPENTER: activate
+      KEY_OK: activate
+      KEY_REPLY: activate
+      KEY_SPACE: activate
+      KEY_PLAYPAUSE: back_or_timer
+      KEY_PLAY: back_or_timer
+      KEY_PAUSE: back_or_timer
+      KEY_PLAYCD: back_or_timer
+      KEY_PAUSECD: back_or_timer
+      KEY_ESC: back_or_timer
+      KEY_HOME: toggle_menu
+      KEY_HOMEPAGE: toggle_menu
+      KEY_BACK: toggle_menu
+      KEY_MENU: toggle_menu
+      KEY_VOLUMEUP: use_timeout
+      KEY_VOLUMEDOWN: recover_timeout
+      BTN_LEFT: activate
+      BTN_MOUSE: activate
+      BTN_RIGHT: toggle_menu
